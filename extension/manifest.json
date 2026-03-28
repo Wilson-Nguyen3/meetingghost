@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "MeetingGhost",
+  "version": "1.0",
+  "description": "Capture transcripts and generate AI summaries.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://meet.google.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
+
